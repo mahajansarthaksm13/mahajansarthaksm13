@@ -1,19 +1,16 @@
 <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0B2A5B,100:3B9EFF&height=230&section=header&text=Sarthak%20Mahajan&fontSize=58&fontColor=E6F2FF&fontAlignY=36&desc=B.Tech%20CSE%20AI%20and%20ML%20at%20MIT%20Academy%20of%20Engineering%20Pune&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Sarthak Mahajan, B.Tech CSE (AI and ML) student at MIT Academy of Engineering, Pune" />
-
 <a href="https://github.com/mahajansarthaksm13">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=3B9EFF&center=true&vCenter=true&width=620&lines=Building+high-throughput+LLM+inference;Shipping+AI+that+protects+real+people;Smart+India+Hackathon+regular;Models+in%2C+products+out." alt="Typing animation: Building high-throughput LLM inference, Shipping AI that protects real people, Smart India Hackathon regular, Models in, products out." />
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png" />
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png" />
+    <img src="assets/hero.gif" width="100%" alt="Sarthak Mahajan, B.Tech CSE (AI and ML) student at MIT Academy of Engineering, Pune. Typing animation: Building high-throughput LLM inference, Shipping AI that protects real people, Smart India Hackathon regular, Models in, products out. Labels: Developer, AI/ML, Open Source, Building, Shipping. Beside it, pixel art of Gojo Satoru with drifting blue pixels." />
+  </picture>
 </a>
 
-<p>
-  <img src="https://img.shields.io/badge/Developer-0D1117?style=for-the-badge&logo=github&logoColor=3B9EFF" alt="Developer" />
-  <img src="https://img.shields.io/badge/AI%2FML-0D1117?style=for-the-badge&logo=pytorch&logoColor=3B9EFF" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/Open_Source-0D1117?style=for-the-badge&logo=opensourceinitiative&logoColor=3B9EFF" alt="Open Source" />
-  <img src="https://img.shields.io/badge/Building-0D1117?style=for-the-badge&logo=docker&logoColor=3B9EFF" alt="Building" />
-  <img src="https://img.shields.io/badge/Shipping-0D1117?style=for-the-badge&logo=githubactions&logoColor=3B9EFF" alt="Shipping" />
-</p>
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=mahajansarthaksm13&label=PROFILE%20VIEWS&color=3B9EFF&style=for-the-badge&abbreviated=true" alt="Profile view counter" />
 
@@ -21,15 +18,6 @@
 
 **I build AI systems that hold up in production: LLM serving infrastructure that's fast under load, and apps that protect people who are easy to overlook.**
 
-</div>
-
-<br>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/gojo-pixel.png" />
-    <img src="assets/gojo-pixel.gif" width="100%" alt="Pixel art of Gojo Satoru looking down, with blue pixels drifting over moving blue waves" />
-  </picture>
 </div>
 
 <br>
