@@ -1,0 +1,43 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [three-part]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the cards
+        run: python3 .github/scripts/stats.py "$GITHUB_REPOSITORY_OWNER" cards
+
+      # The cards live alone on the "stats" branch, replaced each time, so main keeps a clean history.
+      - name: Publish the cards
+        working-directory: cards
+        run: |
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update stats cards"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats
+
+      # GitHub pauses schedules after 60 quiet days. Re-enabling the workflow resets that clock.
+      - name: Keep the schedule alive
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: gh workflow enable stats.yml --repo "$GITHUB_REPOSITORY"
