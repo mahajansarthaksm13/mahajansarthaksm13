@@ -24,41 +24,38 @@
 
 Four AI agents upgrade a project's outdated packages while you sleep. Every upgrade has to pass the tests and a code quality check before it reaches you.
 
-<table>
-  <tr>
-    <td width="282" valign="top"><b>16 of 16</b><br>upgrades <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/MORNING_REPORT.md">passed every check</a>. One still waits for a human security review.</td>
-    <td width="282" valign="top"><b>7h 36m</b><br>alone, with <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/VERIFY_LOG.txt">0 human inputs</a>. I killed it partway and it resumed.</td>
-    <td width="282" valign="top"><b>$0.65</b><br>of AI code fixes, all night.</td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/night-shift-phone-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/night-shift-phone-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/night-shift-dark.svg" />
+  <img src="assets/night-shift-light.svg" width="100%" alt="16 of 16 upgrades passed the quality check. 7h 36m running alone, with 0 human inputs. $0.65 spent on AI code fixes for the whole night." />
+</picture>
 
-<sub>One real night, 20 to 21 December 2026, on a <a href="https://github.com/mahajansarthaksm13/night-shift-fixture/pulls?q=is%3Apr">test project I set up</a>. Built with Omega, Tirion and SonarQube.</sub>
+<sub>One real night in December 2026, killed partway and resumed. One upgrade was held for a human security review. See the <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/MORNING_REPORT.md">morning report</a>, the <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/VERIFY_LOG.txt">log check</a> and the <a href="https://github.com/mahajansarthaksm13/night-shift-fixture/pulls?q=is%3Apr">test project I ran it on</a>. Built with Omega, Tirion and SonarQube.</sub>
 
 ### [AI Legal Integrity](https://github.com/mahajansarthaksm13/ai-legal-integrity)
 
 Checks legal writing for made-up citations. It looks up each claim in open Indian legal data and shows the evidence behind its verdict. [Try the demo](https://ai-legal-integrity.vercel.app).
 
-<table>
-  <tr>
-    <td width="282" valign="top"><b>38,366</b><br>Supreme Court judgments in its <a href="https://github.com/mahajansarthaksm13/ai-legal-integrity/blob/main/docs/DATASETS.md">citation index</a>.</td>
-    <td width="282" valign="top"><b>74,484</b><br>provisions of law, from 1,568 Acts.</td>
-    <td width="282" valign="top"><b>4</b><br>verdicts. One is "unable to verify".</td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/ai-legal-integrity-phone-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/ai-legal-integrity-phone-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ai-legal-integrity-dark.svg" />
+  <img src="assets/ai-legal-integrity-light.svg" width="100%" alt="38,366 Supreme Court judgments in its citation index. 74,484 provisions of law from 1,568 Acts. 4 possible verdicts, one is &quot;unable to verify&quot;." />
+</picture>
 
-<sub>Grew out of <a href="https://github.com/sourabhp2007-hub/ai-thon2.0">Sourabh Patil's AI-Thon 2.0 prototype</a>. I added the verification pipeline and took it live.</sub>
+<sub>Counts from the <a href="https://github.com/mahajansarthaksm13/ai-legal-integrity/blob/main/docs/DATASETS.md">dataset notes</a>. Grew out of <a href="https://github.com/sourabhp2007-hub/ai-thon2.0">Sourabh Patil's AI-Thon 2.0 prototype</a>. I added the verification pipeline and took it live.</sub>
 
 ### [VeriBin](https://github.com/mahajansarthaksm13/TEAM-REMAINDERS_INDRADHANU)
 
 A smart bin that gives recycling a receipt. Each item is scanned, weighed and signed, so a company can prove what it really collected.
 
-<table>
-  <tr>
-    <td width="282" valign="top"><b>110</b><br>automated tests passing.</td>
-    <td width="282" valign="top"><b>41</b><br>of them on the web app, which I built.</td>
-    <td width="282" valign="top"><b>4</b><br>people, still building it.</td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/veribin-phone-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/veribin-phone-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/veribin-dark.svg" />
+  <img src="assets/veribin-light.svg" width="100%" alt="110 automated tests passing across the project. 41 of them on the web app, the part I built. 4 people on the team, still building it." />
+</picture>
 
 <sub>With Khushi Bode (lead), Durgesh Gatkal and Yash Vaidya, for the PCCoE International Grand Challenge 2026.</sub>
 
