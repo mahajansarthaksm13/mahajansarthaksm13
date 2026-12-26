@@ -110,9 +110,9 @@ def card(data, today, theme, phone):
     languages = [(name, size / whole) for name, size in data["sizes"].most_common(TOP_LANGUAGES)]
 
     if phone:
-        width, height, pad = 400, 640, 24
-        stats, digit = [(pad, 74), (pad, 176), (212, 176)], 44
-        bars, langs = (pad, 292, width - 2 * pad, 64), (pad, 404, width - 2 * pad)
+        width, height, pad = 400, 634, 24
+        stats, digit = [(pad, 74), (pad, 192), (212, 192)], 44
+        bars, langs = (pad, 306, width - 2 * pad, 64), (pad, 418, width - 2 * pad)
     else:
         width, height, pad = 846, 348, 32
         stats, digit = [(pad, 84), (366, 84), (606, 84)], 50

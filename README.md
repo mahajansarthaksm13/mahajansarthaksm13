@@ -26,9 +26,9 @@ Four AI agents upgrade a project's outdated packages while you sleep. Every upgr
 
 <table>
   <tr>
-    <td width="282" valign="top"><h3>16 of 16</h3>upgrades passed the <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/MORNING_REPORT.md">quality check</a>. One was still held back for a human security review.</td>
-    <td width="282" valign="top"><h3>7h 36m</h3>running alone, with <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/VERIFY_LOG.txt">0 human inputs</a>. I killed it partway. It picked up where it stopped.</td>
-    <td width="282" valign="top"><h3>$0.65</h3>spent on AI code fixes for the whole night.</td>
+    <td width="282" valign="top"><b>16 of 16</b><br>upgrades <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/MORNING_REPORT.md">passed every check</a>. One still waits for a human security review.</td>
+    <td width="282" valign="top"><b>7h 36m</b><br>alone, with <a href="https://github.com/mahajansarthaksm13/night-shift/blob/main/evidence/night-2026-12-21/VERIFY_LOG.txt">0 human inputs</a>. I killed it partway and it resumed.</td>
+    <td width="282" valign="top"><b>$0.65</b><br>of AI code fixes, all night.</td>
   </tr>
 </table>
 
@@ -40,9 +40,9 @@ Checks legal writing for made-up citations. It looks up each claim in open India
 
 <table>
   <tr>
-    <td width="282" valign="top"><h3>38,366</h3>Supreme Court judgments in the <a href="https://github.com/mahajansarthaksm13/ai-legal-integrity/blob/main/docs/DATASETS.md">citation index</a>.</td>
-    <td width="282" valign="top"><h3>74,484</h3>provisions of law, from 1,568 Acts.</td>
-    <td width="282" valign="top"><h3>4</h3>possible verdicts, including "unable to verify". It says so when it does not know.</td>
+    <td width="282" valign="top"><b>38,366</b><br>Supreme Court judgments in its <a href="https://github.com/mahajansarthaksm13/ai-legal-integrity/blob/main/docs/DATASETS.md">citation index</a>.</td>
+    <td width="282" valign="top"><b>74,484</b><br>provisions of law, from 1,568 Acts.</td>
+    <td width="282" valign="top"><b>4</b><br>verdicts. One is "unable to verify".</td>
   </tr>
 </table>
 
@@ -54,9 +54,9 @@ A smart bin that gives recycling a receipt. Each item is scanned, weighed and si
 
 <table>
   <tr>
-    <td width="282" valign="top"><h3>110</h3>automated tests passing across the project.</td>
-    <td width="282" valign="top"><h3>41</h3>of those cover the web app, which I built.</td>
-    <td width="282" valign="top"><h3>4</h3>people on the team. Still in development.</td>
+    <td width="282" valign="top"><b>110</b><br>automated tests passing.</td>
+    <td width="282" valign="top"><b>41</b><br>of them on the web app, which I built.</td>
+    <td width="282" valign="top"><b>4</b><br>people, still building it.</td>
   </tr>
 </table>
 
