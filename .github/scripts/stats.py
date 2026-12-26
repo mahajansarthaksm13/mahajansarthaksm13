@@ -12,9 +12,10 @@ from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
+# Every card uses the same three accents, left to right: blue, red, purple.
 THEMES = {
-    "dark": dict(bg="#0D1117", line="#1F3A66", text="#E6F2FF", muted="#9DB2CE", accent="#3B9EFF", track="#12233F"),
-    "light": dict(bg="#FFFFFF", line="#C9DDF5", text="#0B2A5B", muted="#4F6480", accent="#1F6FEB", track="#E3EEFB"),
+    "dark": dict(bg="#0D1117", text="#F0ECFF", muted="#A9A6C4", accents=("#3B9EFF", "#FF6B81", "#A97BFF"), track="#1F1B38"),
+    "light": dict(bg="#FFFFFF", text="#1E1640", muted="#5B5678", accents=("#1F6FEB", "#D1304B", "#7A3FE0"), track="#ECE7FA"),
 }
 FONT = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 TOP_LANGUAGES = 5
@@ -88,6 +89,15 @@ def streaks(days, today):
     return current, longest
 
 
+def frame(width, height, theme):
+    """Return the card background with a border that runs from blue through purple to red."""
+    blue, red, purple = theme["accents"]
+    return (
+        f'<linearGradient id="edge"><stop stop-color="{blue}"/><stop offset=".5" stop-color="{purple}"/><stop offset="1" stop-color="{red}"/></linearGradient>'
+        f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="{theme["bg"]}" stroke="url(#edge)" stroke-width="2"/>'
+    )
+
+
 def number(x, y, value, height, colour):
     scale, out = height / 750, []
     for character in f"{value:,}":
@@ -118,14 +128,15 @@ def card(data, today, theme, phone):
         stats, digit = [(pad, 84), (366, 84), (606, 84)], 50
         bars, langs = (pad, 194, 270, 98), (366, 194, 448)
 
-    out = [f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="{t["bg"]}" stroke="{t["line"]}" stroke-width="2"/>']
+    blue, red, purple = t["accents"]
+    out = [frame(width, height, t)]
     facts = [
         (data["total"], "contributions", "in the last 12 months"),
         (current, f"{unit(current)} in a row", "current streak"),
         (longest, f"{unit(longest)} in a row", "longest streak"),
     ]
-    for (x, y), (value, label, note) in zip(stats, facts):
-        out += [number(x, y, value, digit, t["accent"]), words(x, y + 26, label, t["text"], 16, 700), words(x, y + 46, note, t["muted"], 13)]
+    for (x, y), (value, label, note), colour in zip(stats, facts, t["accents"]):
+        out += [number(x, y, value, digit, colour), words(x, y + 26, label, t["text"], 16, 700), words(x, y + 46, note, t["muted"], 13)]
 
     x, y, w, h = bars
     weeks, step = data["weeks"], w / len(data["weeks"])
@@ -133,7 +144,7 @@ def card(data, today, theme, phone):
     out.append(words(x, y - 14, "Contributions by week", t["text"], 14, 700))
     for i, count in enumerate(weeks):
         tall = max(2, count / peak * h)
-        out.append(f'<rect x="{x + i * step:.2f}" y="{y + h - tall:.1f}" width="{step - 1.5:.2f}" height="{tall:.1f}" fill="{t["accent"] if count else t["track"]}"/>')
+        out.append(f'<rect x="{x + i * step:.2f}" y="{y + h - tall:.1f}" width="{step - 1.5:.2f}" height="{tall:.1f}" fill="{(purple if count == peak else blue) if count else t["track"]}"/>')
     if any(weeks):
         out.append(words(x + w, y - 14, f"best: {peak}", t["muted"], 12, 400, "end"))
 
@@ -144,7 +155,7 @@ def card(data, today, theme, phone):
         out += [
             words(x, row, name, t["text"], 14),
             f'<rect x="{left}" y="{row - 10}" width="{room}" height="10" fill="{t["track"]}"/>',
-            f'<rect x="{left}" y="{row - 10}" width="{max(2, share * room):.1f}" height="10" fill="{t["accent"]}"/>',
+            f'<rect x="{left}" y="{row - 10}" width="{max(2, share * room):.1f}" height="10" fill="{purple}"/>',
             words(x + w, row, "<1%" if share < 0.01 else f"{share:.0%}", t["text"], 14, 700, "end"),
         ]
     out.append(words(pad, height - 20, f"Live from GitHub. Last updated {today.day} {today:%b %Y}", t["muted"], 12))
