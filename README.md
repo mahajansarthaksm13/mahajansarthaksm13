@@ -1,9 +1,9 @@
 <a href="https://github.com/mahajansarthaksm13">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png" />
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png" />
-    <img src="assets/hero.gif" width="100%" alt="Sarthak Mahajan. I build AI that proves its work, for people who can't afford to be wrong." />
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-mobile.png" />
+    <source media="(max-width: 600px)" srcset="assets/banner-mobile.gif" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png" />
+    <img src="assets/banner.gif" width="100%" alt="Sarthak Mahajan. I build AI that proves its work, for people who can't afford to be wrong." />
   </picture>
 </a>
 
