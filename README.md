@@ -158,9 +158,9 @@
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/output/github-snake-dark.svg" width="100%" alt="Snake animation eating the mahajansarthaksm13 contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/snake/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/mahajansarthaksm13/mahajansarthaksm13/snake/github-snake-dark.svg" width="100%" alt="Snake animation eating the mahajansarthaksm13 contribution graph" />
   </picture>
 </div>
 
@@ -169,7 +169,7 @@
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sarthak-mahajan-a0649038b"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3B9EFF" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sarthak-mahajan-a0649038b"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNCOUVGRiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
 <a href="mailto:mahajansarthaksm13@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3B9EFF" alt="Email" /></a>
 <a href="https://github.com/mahajansarthaksm13"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=3B9EFF" alt="GitHub" /></a>
 
