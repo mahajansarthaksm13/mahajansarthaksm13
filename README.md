@@ -2,10 +2,10 @@
   <picture>
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/still-phone.png" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.png" />
-    <source media="(max-width: 600px) and (prefers-reduced-transparency: no-preference)" srcset="assets/banner-void-phone.svg" />
-    <source media="(prefers-reduced-transparency: no-preference)" srcset="assets/banner-void.svg" />
-    <source media="(max-width: 600px)" srcset="assets/banner-void-phone.gif" />
-    <img src="assets/banner-void.gif" width="100%" alt="Sarthak Mahajan. I build AI that proves its work, for people who can't afford to be wrong." />
+    <source media="(max-width: 600px) and (prefers-reduced-transparency: no-preference)" srcset="assets/banner-smooth-phone.svg" />
+    <source media="(prefers-reduced-transparency: no-preference)" srcset="assets/banner-smooth.svg" />
+    <source media="(max-width: 600px)" srcset="assets/banner-smooth-phone.gif" />
+    <img src="assets/banner-smooth.gif" width="100%" alt="Sarthak Mahajan. I build AI that proves its work, for people who can't afford to be wrong." />
   </picture>
 </a>
 
