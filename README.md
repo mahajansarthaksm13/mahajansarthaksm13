@@ -59,6 +59,19 @@ A smart bin that gives recycling a receipt. Each item is scanned, weighed and si
 
 <sub>With Khushi Bode (lead), Durgesh Gatkal and Yash Vaidya, for the PCCoE International Grand Challenge 2026.</sub>
 
+### [Vehicle Detection](https://github.com/mahajansarthaksm13/AI-Autonomous-Driving-Suite)
+
+Finds cars, trucks, buses, bikes and people in a traffic photo, and shows how sure it is about each one. A dashboard puts it next to an analysis of fatal Tesla crashes.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/vehicle-detection-phone-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/vehicle-detection-phone-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vehicle-detection-dark.svg" />
+  <img src="assets/vehicle-detection-light.svg" width="100%" alt="5,626 labelled traffic images in the dataset. 11 kinds of road user, from buses to bicycles. 69% detection score (mAP50) on validation images." />
+</picture>
+
+<sub>I trained a YOLOv8s model for 50 epochs. The score is the one saved in the <a href="https://github.com/mahajansarthaksm13/AI-Autonomous-Driving-Suite/blob/main/Project_Artifacts/best.pt">model file</a>. See the <a href="https://github.com/mahajansarthaksm13/AI-Autonomous-Driving-Suite/blob/main/Project_Artifacts/results.png">training curves</a>.</sub>
+
 <br>
 
 <div align="center">
